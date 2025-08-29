@@ -60,6 +60,310 @@
         </p>
     </section>
 
+    <!-- Main Content -->
+    <div class="flex flex-col lg:flex-row gap-4 p-4 sm:p-6">
+        <!-- Card Section -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-6 w-full">
+            <div class="card bg-[#ffffff] shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/emergency.png" class="w-10 h-10" alt="icon" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+
+                <!-- Body -->
+                <div class="card-body text-left px-0 pt-4">
+                    <!-- Title -->
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">National Emergency Number</h2>
+                    <p class="text-sm text-gray-500">National Emergency</p>
+
+                    <!-- Big number -->
+                    <p class="text-3xl font-bold mt-3">999</p>
+
+                    <!-- Badge -->
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
+                            All
+                        </span>
+                    </div>
+
+                    <!-- Bottom actions -->
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card bg-white shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/police.png" class="w-10 h-10" alt="fire" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+                <div class="card-body text-left px-0 pt-4">
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">Police Helpline Number</h2>
+                    <p class="text-sm text-gray-500">Police</p>
+                    <p class="text-3xl font-bold mt-3">999</p>
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">Police</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/fire-service.png" class="w-10 h-10" alt="fire" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+                <div class="card-body text-left px-0 pt-4">
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">
+                        Fire Service Number
+                    </h2>
+                    <p class="text-sm text-gray-500">Fire Service</p>
+                    <p class="text-3xl font-bold mt-3">999</p>
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">Fire</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/ambulance.png" class="w-10 h-10" alt="fire" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+                <div class="card-body text-left px-0 pt-4">
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">Ambulance Service</h2>
+                    <p class="text-sm text-gray-500">Ambulance</p>
+                    <p class="text-3xl font-bold mt-3">1994-999999</p>
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">Health</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/emergency.png" class="w-10 h-10" alt="fire" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+                <div class="card-body text-left px-0 pt-4">
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">Women & Child Helpline</h2>
+                    <p class="text-sm text-gray-500">Women & Child Helpline</p>
+                    <p class="text-3xl font-bold mt-3">109</p>
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">Help</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/emergency.png" class="w-10 h-10" alt="fire" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+                <div class="card-body text-left px-0 pt-4">
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">Anti-Corruption Helpline</h2>
+                    <p class="text-sm text-gray-500">Anti-Corruption</p>
+                    <p class="text-3xl font-bold mt-3">106</p>
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">Govt.</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/emergency.png" class="w-10 h-10" alt="fire" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+                <div class="card-body text-left px-0 pt-4">
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">Electricity Helpline</h2>
+                    <p class="text-sm text-gray-500">Electricity Outage</p>
+                    <p class="text-3xl font-bold mt-3">16216</p>
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">Electricity</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/emergency.png" class="w-10 h-10" alt="fire" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+                <div class="card-body text-left px-0 pt-4">
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">Brac Helpline</h2>
+                    <p class="text-sm text-gray-500">Brac</p>
+                    <p class="text-3xl font-bold mt-3">16445</p>
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">NGO</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white shadow-lg p-4">
+                <div class="flex justify-between items-start">
+                    <figure>
+                        <div class="p-3 rounded-2xl bg-[#FFE9E9] inline-flex">
+                            <img src="./assets/emergency.png" class="w-10 h-10" alt="fire" />
+                        </div>
+                    </figure>
+                    <button class="btn btn-ghost btn-sm likeBtn">
+                        <i class="fa fa-heart text-gray-400"></i>
+                    </button>
+                </div>
+                <div class="card-body text-left px-0 pt-4">
+                    <h2 class="text-base font-bold text-gray-900 leading-tight">Bangladesh Railway Helpline</h2>
+                    <p class="text-sm text-gray-500">Bangladesh Railway</p>
+                    <p class="text-3xl font-bold mt-3">163</p>
+                    <div class="mt-2">
+                        <span class="badge bg-gray-100 text-gray-600 px-3 py-1 rounded-full">Travel</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-between items-center w-full mt-4 gap-2">
+                        <button class="btn btn-sm btn-outline copyBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-number="9">
+                            <i class="fa fa-copy"></i> Copy
+                        </button>
+                        <button
+                            class="btn btn-sm bg-[#00a63e] text-white callBtn w-full sm:w-[150px] h-[40px] md:w-[48%]"
+                            data-name="N" data-number="9">
+                            <i class="fa fa-phone"></i> Call
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+
+
     <!-- js link -->
     <script src="script.js"></script>
 </body>
